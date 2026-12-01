@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abdus Salam — Information Technology student and aspiring web developer from Swat, Pakistan." />
+  <title>Abdus Salam | IT Student & Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Abdus Salam home"><span class="brand-mark">A</span><span>Abdus<span class="brand-light"> Salam</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#interests">Interests</a>
+        <a class="nav-contact" href="#contact">Contact <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> INFORMATION TECHNOLOGY STUDENT</div>
+          <p class="hero-kicker">Hello, I'm</p>
+          <h1>Abdus <span>Salam.</span></h1>
+          <h2>Learning today. <em>Building tomorrow.</em></h2>
+          <p class="hero-description">I’m an enthusiastic Information Technology student at the University of Swat, interested in web technologies, programming, and solving real-world problems through technology.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Let's connect <span>↗</span></a>
+            <a class="button button-quiet" href="#about">Explore portfolio <span>↓</span></a>
+          </div>
+          <div class="hero-meta"><span>BASED IN SWAT, PAKISTAN</span><span class="meta-line"></span><span>OPEN TO LEARNING & OPPORTUNITIES</span></div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="photo-frame">
+            <div class="photo-glow"></div>
+            <div class="profile-placeholder" id="profilePlaceholder"><span>AS</span><small>PROFILE PHOTO</small></div>
+            <img id="profilePhoto" src="profile.png" alt="Portrait of Abdus Salam" onerror="this.style.display='none'" />
+            <div class="photo-caption"><span class="caption-dot"></span> CURIOUS BY NATURE</div>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon">✳</span><span>Always learning<br><b>Something new</b></span></div>
+          <div class="floating-note note-bottom"><span class="note-icon note-code">&lt;/&gt;</span><span>INTERESTED IN<br><b>Web Development</b></span></div>
+          <div class="hero-number">01 <span>— PORTFOLIO</span></div>
+        </div>
+      </div>
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+    </section>
+
+    <section class="intro-strip"><div class="container strip-inner"><span>TECHNOLOGY</span><i>✳</i><span>CREATIVITY</span><i>✳</i><span>PROBLEM SOLVING</span><i>✳</i><span>CONTINUOUS LEARNING</span></div></section>
+
+    <section class="section about-section" id="about">
+      <div class="container two-column">
+        <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>Driven by curiosity.<br><span>Focused on growth.</span></h2></div>
+        <div class="about-content reveal"><p class="lead">I am a motivated and hardworking student with a strong interest in technology and computer science.</p><p>I enjoy learning new skills, improving my knowledge, and gaining practical experience. I consider myself responsible, adaptable, and team-oriented, with good problem-solving and communication abilities. I’m looking for opportunities to apply what I learn, grow with experienced people, and contribute positively to a team.</p><div class="about-facts"><div><strong>BS IT</strong><span>IN PROGRESS</span></div><div><strong>Swat</strong><span>PAKISTAN</span></div><div><strong>3</strong><span>LANGUAGES</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">02 / EDUCATION</p><h2>My learning <span>journey.</span></h2><p class="section-subtitle">Building a foundation in information and communication technologies.</p></div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><div class="timeline-marker">01</div><div class="timeline-card"><div class="timeline-top"><span class="timeline-label">CURRENT STUDY</span><span class="timeline-location">Mingora, Pakistan</span></div><h3>BS Information Technology</h3><p class="timeline-place">University of Swat</p><p>Currently pursuing a bachelor's degree in Information Technology, with a focus on developing knowledge across computing and digital technologies.</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-marker">02</div><div class="timeline-card"><div class="timeline-top"><span class="timeline-label">COMPLETED</span></div><h3>Intermediate</h3><p class="timeline-place">Pakistan</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-marker">03</div><div class="timeline-card"><div class="timeline-top"><span class="timeline-label">COMPLETED</span></div><h3>Matriculation</h3><p class="timeline-place">Pakistan</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">03 / SKILLS</p><h2>Tools I’m learning <span>and using.</span></h2><p class="section-subtitle">A growing toolkit built through study, practice, and curiosity.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>Web technologies</h3><p>HTML5, CSS3, JavaScript basics</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon">▤</div><h3>Programming & data</h3><p>Foundational programming and database knowledge.</p><div class="tags"><span>C++</span><span>MySQL</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon">▦</div><h3>Productivity tools</h3><p>Comfortable with everyday office and presentation tools.</p><div class="tags"><span>Word</span><span>PowerPoint</span><span>Excel</span><span>Access</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon">✳</div><h3>People skills</h3><p>Working well with others and communicating thoughtfully.</p><div class="tags"><span>Teamwork</span><span>Communication</span><span>Listening</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section languages-section">
+      <div class="container language-layout">
+        <div class="section-heading reveal"><p class="eyebrow">04 / LANGUAGES</p><h2>Communication <span>matters.</span></h2><p class="section-subtitle">Languages I use to connect, learn, and collaborate.</p></div>
+        <div class="language-list reveal">
+          <div class="language-row"><div><strong>Pashto</strong><span>Mother tongue</span></div><div class="language-level"><b>Native</b><span class="level-track"><i style="width:100%"></i></span></div></div>
+          <div class="language-row"><div><strong>Urdu</strong><span>Proficient</span></div><div class="language-level"><b>C2</b><span class="level-track"><i style="width:100%"></i></span></div></div>
+          <div class="language-row"><div><strong>English</strong><span>Proficient understanding & writing</span></div><div class="language-level"><b>C1 / B1</b><span class="level-track"><i style="width:78%"></i></span></div></div>
+          <p class="language-note">English levels from CV: Listening C1 · Reading C1 · Spoken production B1 · Spoken interaction B1 · Writing C1.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section interests-section" id="interests">
+      <div class="container interests-layout">
+        <div class="section-heading reveal"><p class="eyebrow">05 / BEYOND THE SCREEN</p><h2>Interests that <span>keep me inspired.</span></h2></div>
+        <div class="interest-cards">
+          <article class="interest-card reveal"><span class="interest-number">01</span><div class="interest-symbol">🏏</div><h3>Cricket</h3><p>Active cricket player who enjoys the energy, teamwork, and strategy of the game.</p></article>
+          <article class="interest-card reveal"><span class="interest-number">02</span><div class="interest-symbol">⚽</div><h3>Football</h3><p>Passionate football fan who enjoys following matches and tournaments.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-panel reveal">
+        <div><p class="eyebrow">06 / GET IN TOUCH</p><h2>Have an opportunity<br>or an idea? <em>Let’s talk.</em></h2><p class="contact-copy">I’m always interested in learning, meeting people, and exploring opportunities to grow.</p></div>
+        <div class="contact-details"><a href="mailto:abdusdakorak2@gmail.com"><span>EMAIL</span><strong>abdusdakorak2@gmail.com ↗</strong></a><a href="tel:+923013041814"><span>PHONE</span><strong>+92 301 3041814 ↗</strong></a><div><span>LOCATION</span><strong>Swat, Khyber Pakhtunkhwa, Pakistan</strong></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">A</span><span>Abdus<span class="brand-light"> Salam</span></span></a><p>Designed with purpose. Built with curiosity.</p><span>© <span id="year"></span> ABDUS SALAM</span><a class="back-top" href="#home">BACK TO TOP ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
